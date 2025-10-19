@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio — St. Carlo Acutis</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#fbfbfd;
+      --card:#ffffff;
+      --muted:#6b7280;
+      --accent:#7c3aed;
+      --accent-2:#06b6d4;
+      --heading: #0f172a;
+      --max-width:1100px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,'Helvetica Neue',Arial;
+      background:linear-gradient(180deg,var(--bg),#f7f8fb); color:var(--heading);
+      -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+      padding:32px; display:flex; justify-content:center;
+    }
+    .container{width:100%; max-width:var(--max-width);}
+    header{display:flex; gap:20px; align-items:center; margin-bottom:28px}
+    .hero-img{width:110px; height:110px; border-radius:12px; overflow:hidden; flex-shrink:0; box-shadow:0 6px 20px rgba(16,24,40,0.08)}
+    .hero-img img{width:100%; height:100%; object-fit:cover; display:block}
+    h1{font-family:Playfair Display,serif; font-size:30px; margin:0}
+    p.lead{margin:6px 0 0; color:var(--muted)}
+
+    .grid{display:grid; grid-template-columns: 1fr 340px; gap:28px}
+    @media (max-width:900px){.grid{grid-template-columns:1fr} .aside{order:2}}
+
+    /* Card */
+    .card{background:var(--card); border-radius:14px; padding:20px; box-shadow:0 6px 20px rgba(16,24,40,0.04)}
+    .section-title{display:flex; justify-content:space-between; gap:12px; align-items:center}
+    .section-title h2{margin:0; font-size:18px}
+    .meta{color:var(--muted); font-size:14px}
+
+    /* Bio */
+    .bio dt{font-weight:600; margin-top:12px}
+    .bio dd{margin:2px 0 8px; color:var(--muted)}
+
+    /* Quotes */
+    blockquote{margin:0; padding:14px 18px; border-left:4px solid var(--accent); background:linear-gradient(180deg, rgba(124,58,237,0.03), transparent); border-radius:8px}
+    blockquote p{margin:0; font-style:italic}
+
+    /* Timeline */
+    .timeline{display:flex; flex-direction:column; gap:12px}
+    .tl-item{display:flex; gap:12px}
+    .tl-marker{width:10px; height:10px; background:var(--accent-2); border-radius:50%; margin-top:6px}
+    .tl-body small{color:var(--muted)}
+
+    /* Gallery */
+    .gallery{display:grid; grid-template-columns:repeat(2,1fr); gap:10px}
+    .gallery img{width:100%; height:140px; object-fit:cover; border-radius:8px}
+
+    /* Footer */
+    footer{margin-top:18px; color:var(--muted); font-size:13px;}
+
+    /* Print-friendly */
+    @media print{
+      body{padding:0}
+      header .hero-img{display:none}
+      .grid{grid-template-columns:1fr}
+      .aside{order:2}
+      .card{box-shadow:none; border-radius:0}
+    }
+
+    /* Small helpers */
+    .btn{display:inline-block; padding:8px 14px; border-radius:10px; background:var(--accent); color:white; font-weight:600; text-decoration:none}
+    .muted{color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="hero-img card"><img src="https://upload.wikimedia.org/wikipedia/en/thumb/c/c8/Carlo_Acutis_%28born_1991%29.jpg/250px-Carlo_Acutis_%28born_1991%29.jpg" alt="St. Carlo Acutis"></div>
+      <div>
+        <h1>St. Carlo Acutis</h1>
+        <p class="lead">A modern example of holiness for youth — patron of the internet and those who use technology for good.</p>
+      </div>
+    </header>
+
+    <main class="grid">
+      <section>
+        <article class="card">
+          <div class="section-title">
+            <h2>About</h2>
+            <span class="meta">May 3, 1991 — October 12, 2006</span>
+          </div>
+          <p class="muted" style="margin-top:12px">Carlo Acutis was an Italian teenager who combined a deep Eucharistic devotion with an aptitude for computers. He created a widely-traveled exhibition documenting Eucharistic miracles and used the web to evangelize. He was canonized as a saint in 2024.</p>
+
+          <hr style="margin:18px 0">
+
+          <div class="section-title"><h2>Quick Facts</h2><span class="meta">Personal details</span></div>
+          <dl class="bio">
+            <dt>Full name</dt><dd>Carlo Acutis</dd>
+            <dt>Born</dt><dd>May 3, 1991 — London, England</dd>
+            <dt>Died</dt><dd>October 12, 2006 — Monza, Italy</dd>
+            <dt>Feast Day</dt><dd>October 12</dd>
+            <dt>Patronage</dt><dd>Youth, internet users, programmers</dd>
+          </dl>
+
+          <hr style="margin:18px 0">
+
+          <div class="section-title"><h2>Life & Faith</h2></div>
+          <p class="muted">Carlo attended Mass daily and had a particular devotion to the Eucharist. He once called the Eucharist his "highway to heaven." He used his web skills to document Eucharistic miracles worldwide and to create resources for the faithful.</p>
+
+          <hr style="margin:18px 0">
+
+          <div class="section-title"><h2>Legacy</h2></div>
+          <ul class="muted" style="margin:10px 0 0 18px">
+            <li>Created the <em>International Exhibition of Eucharistic Miracles</em>.</li>
+            <li>Canonized in 2024 — the first millennial saint.</li>
+            <li>Inspires youth to use technology for evangelization.</li>
+          </ul>
+
+        </article>
+
+        <article class="card" style="margin-top:18px">
+          <div class="section-title"><h2>Inspirational Quotes</h2><span class="meta">Words to reflect on</span></div>
+          <div style="margin-top:12px">
+            <blockquote><p>"The Eucharist is my highway to heaven."</p></blockquote>
+            <div style="height:8px"></div>
+            <blockquote><p>"All people are born as originals, but many die as photocopies."</p></blockquote>
+            <div style="height:8px"></div>
+            <blockquote><p>"To be always close to Jesus, that's my life plan."</p></blockquote>
+          </div>
+        </article>
+
+        <article class="card" style="margin-top:18px">
+          <div class="section-title"><h2>Timeline</h2><span class="meta">Key dates</span></div>
+          <div class="timeline" style="margin-top:12px">
+            <div class="tl-item"><div class="tl-marker"></div><div class="tl-body"><strong>1991</strong> <div class="muted"><small>Born in London, raised in Milan.</small></div></div></div>
+            <div class="tl-item"><div class="tl-marker"></div><div class="tl-body"><strong>2002</strong> <div class="muted"><small>Received First Communion; began deep Eucharistic devotion.</small></div></div></div>
+            <div class="tl-item"><div class="tl-marker"></div><div class="tl-body"><strong>2006</strong> <div class="muted"><small>Diagnosed with leukemia and offered his suffering for the Pope and Church; died on October 12.</small></div></div></div>
+            <div class="tl-item"><div class="tl-marker"></div><div class="tl-body"><strong>2020</strong> <div class="muted"><small>Beatified in Assisi (Oct 10, 2020).</small></div></div></div>
+            <div class="tl-item"><div class="tl-marker"></div><div class="tl-body"><strong>2024</strong> <div class="muted"><small>Canonized as a saint (May 23, 2024).</small></div></div></div>
+          </div>
+        </article>
+
+      </section>
+
+      <aside class="aside">
+        <div class="card">
+          <h3 style="margin-top:0">Photo Gallery</h3>
+          <div class="gallery" style="margin-top:10px">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpvbq0CggqYqhYT6XxwUS1Wid1MBAjL3Ht9g&s" alt="St. Carlo Acutis portrait 1">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT0zlgpJKn9-Jp108bCQO2mFt-1m6azbJWN9w&s" alt="Eucharistic Miracles Exhibit 1">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRv2zXIOZXPr-BdaZlVBtbUFAEYiSHQGtrbEw&s" alt="Eucharistic Miracles Exhibit 2">
+          </div>
+
+          <hr style="margin:14px 0">
+
+          <h3 style="margin:0">Prayer</h3>
+          <p class="muted" style="margin-top:8px">God, our Father, you gave us Carlo as an example of youth holiness. Help us follow his example and use the gifts you have given us for the good of others.</p>
+
+          <div style="margin-top:12px; display:flex; gap:8px; flex-wrap:wrap">
+            <a class="btn" style="background:var(--accent-2)" href="#">View Eucharistic Miracles</a>
+          </div>
+        </div>
+</body>          
+</html>
